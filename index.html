@@ -566,11 +566,12 @@ html.modal-open{overflow:hidden}
 
   <section id="projects" aria-label="Projects">
     <div class="sec-h">
-      <div><small>Eight case studies</small><h2>Projects</h2></div>
+      <div><small>Nine case studies</small><h2>Projects</h2></div>
       <div class="seg" role="group" aria-label="Filter projects">
         <button type="button" id="f-all" data-f="all" aria-pressed="true">All</button>
         <button type="button" id="f-veh" data-f="vehicles" aria-pressed="false">Vehicles</button>
         <button type="button" id="f-rob" data-f="robots" aria-pressed="false">Robots</button>
+        <button type="button" id="f-prod" data-f="product" aria-pressed="false">Product</button>
       </div>
     </div>
     <div class="pgrid">
@@ -651,6 +652,16 @@ html.modal-open{overflow:hidden}
           <p>An economy seat redesigned for repair, not landfill: a tool-free dovetail slide-and-lock, a generative-lattice frame about 40% lighter, and glue-free parts.</p>
           <div class="ptags"><span>Fusion 360</span><span>DfMA</span><span>Generative design</span></div>
           <button class="pill-btn" type="button" data-open="seat" id="open-seat">Read the case study</button>
+        </div>
+      </article>
+      <article class="pcard" data-f="product">
+        <div class="pimg cover"><img src="tenant_hero.jpg" alt="" loading="lazy"></div>
+        <div class="pbody">
+          <p class="pmeta">Coursework · Team pitch</p>
+          <h3>Good Tenant</h3>
+          <p>A free guide app for first-time student renters in London, from looking to leaving. I sized the market from new-student intake and checked the numbers behind the pitch.</p>
+          <div class="ptags"><span>Market sizing</span><span>HESA data</span><span>User research</span></div>
+          <button class="pill-btn" type="button" data-open="tenant" id="open-tenant">Read the case study</button>
         </div>
       </article>
       <article class="pcard" data-f="vehicles robots">
@@ -1231,6 +1242,94 @@ html.modal-open{overflow:hidden}
     </div>
   </div>
 </dialog>
+<dialog class="case" id="tenant" aria-label="Good Tenant">
+  <div class="case-in">
+    <button class="close" type="button" data-close aria-label="Close case study">Close</button>
+    <!-- Good Tenant -->
+    <article class="spread" data-f="product">
+      <figure class="media">
+        <img src="tenant_hero.jpg" alt="Concept wheel: six tenancy stages from recommended to moving out, with guide, set-up, record and move-out features around it" loading="lazy">
+        <span class="tagline">One guide, six stages</span>
+      </figure>
+      <div class="story">
+        <p class="meta"><b>Coursework · Team of five</b> · Innovation &amp; Entrepreneurship · business pitch, no app built</p>
+        <h3>Good Tenant: one guide from looking to leaving</h3>
+        <dl class="figs">
+          <div><dd class="hi">52%</dd><dt>Of surveyed renters who moved out lost deposit money</dt></div>
+          <div><dd>64–75k</dd><dt>First-time student renters in London a year</dt></div>
+          <div><dd>187 → 1,814</dd><dt>Users, Year 1 at UCL to Year 3 in London</dt></div>
+        </dl>
+        <p>It started with my own move-out, when I lost over £1,300 of my deposit. In our survey (43 responses, 33 of them renters), 52% of those who had moved out lost deposit money. Good Tenant is a free app, recommended through universities and students’ unions, that guides first-time renters through each stage of a tenancy and keeps a dated record as proof. In a team of five I made the concept, market and sizing slides, built the deck’s references, and presented six slides at the final pitch.</p>
+      </div>
+    </article>
+
+    <div class="deep" data-f="product" aria-label="Good Tenant market sizing">
+      <section class="dcol">
+        <h4>Sizing from new students, not headcount</h4>
+        <figure class="dimg" style="aspect-ratio:1400/335"><img src="tenant_trend.jpg" alt="Line chart: London new full-time students rose from 147k in 2014/15 to 248k in 2024/25, with three scenarios to 2030/31 of 238k, 255k and 271k" loading="lazy"></figure>
+        <ul class="facts">
+          <li><b>Changed the base</b> from all enrolled students to new entrants, because each year’s first-time renters are the new arrivals.</li>
+          <li><b>HESA Table 1</b>, cross-checked against UCAS, ONS, Home Office and OfS figures.</li>
+          <li><b>London intake up 69%</b> in ten years, from 147k to 248k. Three scenarios for 2030/31: 238k, 255k and 271k.</li>
+        </ul>
+      </section>
+      <section class="dcol">
+        <h4>TAM, SAM and SOM</h4>
+        <figure class="dimg"><img src="tenant_som.jpg" alt="Nested ellipses: TAM of new full-time students in England, SAM of first-time student renters in London, SOM of 187 users at UCL in Year 1" loading="lazy"></figure>
+        <div class="cmp-wrap"><table class="cmp">
+          <thead><tr><th scope="col">Layer</th><th scope="col">People a year</th><th scope="col">Value</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">TAM · England</th><td>790k–888k</td><td>£55–62m</td></tr>
+            <tr><th scope="row">SAM · London</th><td>64k–75k</td><td>£4.5–5.2m</td></tr>
+            <tr><th scope="row">SOM · Year 1, UCL</th><td class="hi">187</td><td class="hi">£13.4k</td></tr>
+            <tr><th scope="row">SOM · Year 3, London</th><td class="hi">1,814</td><td class="hi">£119k</td></tr>
+          </tbody></table></div>
+        <p class="dnote">Value assumes about £70 per user a year from bill set-up and guarantor referral commissions. Year 1 = UCL’s first-time renters × 30% reach through the students’ union × 6.6% sign-up; the SU UCL newsletter already reaches about 28% of students.</p>
+      </section>
+      <section class="dcol">
+        <h4>Checking the plan and the sources</h4>
+        <figure class="dimg"><img src="tenant_projection.jpg" alt="Stacked bar chart on a log scale: TAM, SAM and SOM from 2024/25 to Year 3, with SOM growing from 187 to 1,814" loading="lazy"></figure>
+        <ul class="facts">
+          <li><b>Bottom-up check</b>, channel by channel (welcome fair, SU emails, SU stories): 45 to 1,215 sign-ups, midpoint 416. The plan’s 187 sits inside the range, on the cautious side.</li>
+          <li><b>139 references</b> for the whole deck in Harvard style, numbered in order of first use.</li>
+          <li><b>Opened and checked 40+ sources.</b> One tube footfall figure cited for Oxford Circus turned out to be Holborn’s.</li>
+        </ul>
+        <h5>Limits and next steps</h5>
+        <p class="dnote">This was a pitch, not a launched product: no app was built. The 6.6% sign-up rate is a landing-page benchmark, not a measured rate, and a UCL pilot would test it. The Year 3 agent-listing figure still rests on a team estimate without a public source.</p>
+      </section>
+    </div>
+
+    <div class="deep two" data-f="product" aria-label="Good Tenant research">
+      <section class="dcol">
+        <h4>From one lost deposit to a guide</h4>
+        <p class="dnote">I mapped how nine weeks of team research changed the idea.</p>
+        <ol class="steps">
+          <li><div><b>Week 0 · My own move-out</b><em>Lost over £1,300 of deposit. First idea: a shared thread for housemates to split bills.</em></div></li>
+          <li><div><b>Weeks 1–2 · Desk research</b><em>Renters felt unprepared, so the gap is knowledge: build a guide, not a chat.</em></div></li>
+          <li><div><b>Weeks 4–5 · Survey</b><em>Only 9% named bill-splitting a top pain; deposits and repairs ranked higher.</em></div></li>
+          <li><div><b>Weeks 6–7 · Interviews</b><em>Both industry interviews named guarantors as the main barrier, so referencing prep was added.</em></div></li>
+          <li><div><b>Weeks 8–9 · Market data</b><em>More students, fewer of them in halls: focus on first-time renters in London, reached through universities.</em></div></li>
+        </ol>
+        <p class="dnote">Two personas kept the design grounded: Billy, a second-year sharing with four friends (based on my own story), and Lin, a first-year MSc student from China with no UK guarantor or credit history.</p>
+      </section>
+      <section class="dcol">
+        <h4>Seven stakeholders, one gap</h4>
+        <div class="cmp-wrap"><table class="cmp">
+          <thead><tr><th scope="col">Stakeholder · evidence</th><th scope="col">Share</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Student renters · lost deposit money</th><td class="hi">52%</td></tr>
+            <tr><th scope="row">Guarantor services · a top-3 difficulty</th><td>36%</td></tr>
+            <tr><th scope="row">Utilities · set-up was hard</th><td>42%</td></tr>
+            <tr><th scope="row">Cleaning · deductions for cleaning</th><td>77%</td></tr>
+            <tr><th scope="row">University housing · students in halls, was 18%</th><td>14%</td></tr>
+          </tbody></table></div>
+        <p class="dnote">Landlords and property managers, and deposit-protection schemes, complete the seven. All of them share one gap: no one guides a first-time renter through the whole tenancy.</p>
+        <h5>How might we</h5>
+        <p class="dnote">…give first-time student renters the right guidance at each stage of renting, including awareness of their legal rights and responsibilities?</p>
+      </section>
+    </div>
+  </div>
+</dialog>
 <dialog class="case" id="shell" aria-label="Shell Eco-marathon engine">
   <div class="case-in">
     <button class="close" type="button" data-close aria-label="Close case study">Close</button>
@@ -1296,7 +1395,7 @@ html.modal-open{overflow:hidden}
   const btns=[...document.querySelectorAll('#projects .seg button')],cards=[...document.querySelectorAll('.pcard')];
   function apply(f){btns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.f===f)));cards.forEach(c=>c.hidden=!(f==='all'||c.dataset.f.split(' ').includes(f)));try{localStorage.setItem('js-f2',f)}catch(e){}}
   btns.forEach(b=>b.addEventListener('click',()=>apply(b.dataset.f)));
-  let s='all';try{s=localStorage.getItem('js-f2')||'all'}catch(e){}apply(['all','vehicles','robots'].includes(s)?s:'all');
+  let s='all';try{s=localStorage.getItem('js-f2')||'all'}catch(e){}apply(['all','vehicles','robots','product'].includes(s)?s:'all');
 
   /* photos */
   const PH={"01": ["Into the white", "Scottish Highlands · Dec 2025", "24mm · f/8 · 1/80 · ISO 100", 760, 506], "02": ["Break in the weather", "Scottish Highlands · Dec 2025", "24mm · f/8 · 1/50 · ISO 100", 760, 506], "03": ["Loch from the summit", "Scottish Highlands · Dec 2025", "56mm · f/8 · 1/80 · ISO 100", 760, 506], "04": ["Summit shelter, whiteout", "Scottish Highlands · Dec 2025", "", 760, 506], "05": ["Last light on the path", "Scottish Highlands · Dec 2025", "24mm · f/8 · 1/50 · ISO 200", 760, 506], "06": ["First snow", "Scottish Highlands · Dec 2025", "200mm · f/9 · 1/30 · ISO 200", 760, 506], "07": ["Glacial lake", "Wales · Nov 2025", "24mm · f/9 · 1/60 · ISO 125", 760, 506], "08": ["The ridge line", "Wales · Nov 2025", "24mm · f/9 · 1/80 · ISO 125", 760, 506], "09": ["Sea of cloud", "Southern Taihang, China · Apr 2026", "71mm · f/6.3 · 1/1000 · ISO 125", 760, 380], "10": ["Canyon at dawn", "Southern Taihang, China · Mar 2026", "NIKKOR Z 24–200mm", 760, 380], "11": ["The way down", "West Highlands, Scotland · Jun 2026", "24mm · f/9 · 1/80 · ISO 400", 760, 505], "12": ["Island bay", "Rubha Hunish, Isle of Skye · Jun 2026", "50mm · f/8 · 1/200 · ISO 100", 760, 506], "13": ["Lookout", "Rubha Hunish Bothy, Isle of Skye · Jun 2026", "24mm · f/8 · 1/640 · ISO 160", 760, 506], "14": ["Hut at the edge", "Rubha Hunish Bothy, Isle of Skye · Jun 2026", "24mm · f/10 · 1/400 · ISO 160", 760, 506], "15": ["Watching the water", "Rubha Hunish, Isle of Skye · Jun 2026", "79mm · f/10 · 1/500 · ISO 160", 760, 506], "16": ["Rainbow over the loch", "Scottish Highlands · Dec 2025", "200mm · f/8 · 1/40 · ISO 100", 506, 760], "17": ["Pier", "Llandudno, Wales · Nov 2025", "110mm · f/6.3 · 1/250 · ISO 125", 570, 760], "18": ["Chalk edge", "Seven Sisters, East Sussex · Jun 2025", "69mm · f/9 · 1/640 · ISO 100", 506, 760], "19": ["Looking up", "London · Nov 2025", "24mm · f/4 · 1/160 · ISO 100", 760, 506], "20": ["Turbine Hall", "London · Nov 2025", "42mm · f/5.3 · 1/80 · ISO 800", 506, 760], "21": ["Westminster, 15 seconds", "London · Mar 2025", "24mm · f/20 · 15s · ISO 50", 760, 506], "22": ["Wellington Arch", "London · Oct 2025", "54mm · f/5.6 · 1/320 · ISO 100", 760, 760], "23": ["Harbour from the hills", "Hong Kong · Apr 2026", "70mm · f/6 · 1/1000 · ISO 100", 760, 506], "24": ["City at night", "Victoria Peak, Hong Kong · Sep 2025", "24mm · f/4 · 1/8 · ISO 16000", 760, 506], "25": ["Skyline, still water", "Nanjing, China · Aug 2026", "24mm · f/8 · 1/80 · ISO 400", 760, 380], "26": ["Temple on the rock", "Laojun Mountain, Luoyang, China · Jul 2025", "24mm · f/5.6 · 1/60 · ISO 100", 502, 760], "27": ["Under the light", "Red Bull Racing show car · Feb 2025", "24mm · f/6.3 · 1/25 · ISO 100", 760, 506], "28": ["Halo", "Red Bull Racing show car · Feb 2025", "155mm · f/6.3 · 1/25 · ISO 100", 506, 760], "29": ["Endplate", "Red Bull Racing show car · Feb 2025", "52mm · f/6.3 · 1/25 · ISO 320", 506, 760], "30": ["Welcome committee", "Bali, Indonesia · Sep 2025", "24mm · f/4.5 · 1/160 · ISO 125", 760, 506], "31": ["Grooming", "Bali, Indonesia · Sep 2025", "145mm · f/6.3 · 1/200 · ISO 560", 760, 428], "32": ["Highland cow", "Isle of Skye · Jun 2026", "24mm · f/10 · 1/60 · ISO 250", 760, 506], "33": ["Camp", "MacLehose Trail campsite, Hong Kong · Apr 2026", "24mm · f/4 · 1/30 · ISO 16000", 760, 506], "34": ["Wind-carved snow", "Scottish Highlands · Dec 2025", "", 760, 506], "35": ["Seongsan from above", "Seongsan Ilchulbong, Jeju", "", 760, 506], "36": ["Down the crater rim", "Seongsan Ilchulbong, Jeju", "", 506, 760], "37": ["Yellow-banded light", "Jeju, South Korea", "", 760, 506], "38": ["Leaving port", "Jeju, South Korea", "", 760, 506], "39": ["Cat in the tall grass", "Jeju, South Korea", "", 507, 760], "40": ["Poetry and music night", "Seogwipo, Jeju · Sep 2026", "", 506, 760], "41": ["Under the Drum Tower", "Beijing, China", "", 506, 760], "43": ["Harbour and cable cars", "Singapore", "", 760, 506], "44": ["Snow larch", "Aba, Sichuan, China", "", 427, 760]},AL={"all": ["Photography", "Scotland · Wales · Jeju · China · Hong Kong · Singapore · London · Bali", ["05", "04", "01", "02", "03", "06", "16", "34", "14", "12", "13", "15", "11", "32", "07", "08", "17", "35", "36", "37", "38", "39", "40", "09", "10", "44", "26", "41", "25", "24", "23", "33", "43", "21", "19", "20", "22", "18", "27", "28", "29", "30", "31"]]};
@@ -1328,7 +1427,7 @@ html.modal-open{overflow:hidden}
     d.addEventListener('close',()=>document.documentElement.classList.remove('modal-open'));
   });
   /* deep links: /#segway, /#hachi-pot, /#project-330 ... open that case study */
-  const SLUG={'project-330':'p330','chery':'p330','electric-gt':'gt','segway':'seg','hachi-pot':'hachi','stackin-beats':'beats','running-blade':'blade','shell-eco-marathon':'shell','aircraft-seat':'seat'};
+  const SLUG={'project-330':'p330','chery':'p330','electric-gt':'gt','segway':'seg','hachi-pot':'hachi','stackin-beats':'beats','running-blade':'blade','shell-eco-marathon':'shell','aircraft-seat':'seat','good-tenant':'tenant'};
   function openFromHash(){const h=decodeURIComponent(location.hash.slice(1)).toLowerCase();const id=SLUG[h]||h;const d=id&&document.getElementById(id);
     if(!d||!d.matches('dialog.case'))return;document.querySelectorAll('dialog[open]').forEach(x=>x.close());
     const c=document.getElementById('open-'+id);if(c)c.scrollIntoView({block:'center'});
