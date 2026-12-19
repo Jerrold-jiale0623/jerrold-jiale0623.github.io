@@ -566,7 +566,7 @@ html.modal-open{overflow:hidden}
 
   <section id="projects" aria-label="Projects">
     <div class="sec-h">
-      <div><small>Nine case studies</small><h2>Projects</h2></div>
+      <div><small>Ten case studies</small><h2>Projects</h2></div>
       <div class="seg" role="group" aria-label="Filter projects">
         <button type="button" id="f-all" data-f="all" aria-pressed="true">All</button>
         <button type="button" id="f-veh" data-f="vehicles" aria-pressed="false">Vehicles</button>
@@ -655,13 +655,23 @@ html.modal-open{overflow:hidden}
         </div>
       </article>
       <article class="pcard" data-f="product">
-        <div class="pimg cover"><img src="tenant_hero.jpg" alt="" loading="lazy"></div>
+        <div class="pimg cover"><img src="tenant_cover.jpg" alt="" loading="lazy"></div>
         <div class="pbody">
           <p class="pmeta">Coursework · Team pitch</p>
           <h3>Good Tenant</h3>
           <p>A free guide app for first-time student renters in London, from looking to leaving. I sized the market from new-student intake and checked the numbers behind the pitch.</p>
           <div class="ptags"><span>Market sizing</span><span>HESA data</span><span>User research</span></div>
           <button class="pill-btn" type="button" data-open="tenant" id="open-tenant">Read the case study</button>
+        </div>
+      </article>
+      <article class="pcard" data-f="product">
+        <div class="pimg cover"><img src="lab_card.jpg" alt="" loading="lazy"></div>
+        <div class="pbody">
+          <p class="pmeta">Coursework · Team · 2046 foresight</p>
+          <h3>Lab Within Reach</h3>
+          <p>Stroke prevention for a remote valley in Yunnan whose only road is often cut, designed for 2046. I led Concept A: a pill dock and an ear clip that raises a stroke alarm.</p>
+          <div class="ptags"><span>Foresight</span><span>Medical devices</span><span>Decision matrix</span></div>
+          <button class="pill-btn" type="button" data-open="lab" id="open-lab">Read the case study</button>
         </div>
       </article>
       <article class="pcard" data-f="vehicles robots">
@@ -1330,6 +1340,68 @@ html.modal-open{overflow:hidden}
     </div>
   </div>
 </dialog>
+<dialog class="case" id="lab" aria-label="Lab Within Reach">
+  <div class="case-in">
+    <button class="close" type="button" data-close aria-label="Close case study">Close</button>
+    <!-- Lab Within Reach -->
+    <article class="spread" data-f="product">
+      <figure class="media duo">
+        <div class="half"><img src="lab_map.jpg" alt="Relief map of the Dulong River valley, with Dizhengdang village and the single road out to Gongshan" loading="lazy"><span class="tagline">One road out of the valley</span></div>
+        <div class="half"><img src="lab_ear.jpg" alt="Render of the Ear Guard clip on a model ear, with sensor pads at the top of the ear and on the lobe" loading="lazy"><span class="tagline">Concept A · Ear Guard</span></div>
+      </figure>
+      <div class="story">
+        <p class="meta"><b>Coursework · Team of five</b> · Design Engineering Futures · 2046 scenario, no prototype</p>
+        <h3>Lab Within Reach: stroke care that survives a cut road</h3>
+        <dl class="figs">
+          <div><dd class="hi">34.7</dd><dt>Weighted score for A+C, ahead of C at 30.7</dt></div>
+          <div><dd>±20%</dd><dt>Shift any one weight; A+C still ranks first</dt></div>
+          <div><dd>4 of 4</dd><dt>Futures where A+C beats today’s care</dt></div>
+        </dl>
+        <p>Dulongjiang, a valley in Yunnan, has one road out, and snow, rain or a lockdown can cut it for days or weeks. For a stroke survivor on an antiplatelet drug, that means missed blood tests and no one noticing a missed pill. In our 2046 service, Concept A watches the patient at home, Concept C sends a robot to draw blood and test the drug on the spot, and a named county doctor signs every new plan, road open or cut. I led Concept A’s design decisions, presented the enablers, concepts and evaluation at the interim review, and took the microwave and stroke-alarm questions.</p>
+      </div>
+    </article>
+
+    <div class="deep" data-f="product" aria-label="Lab Within Reach in detail">
+      <section class="dcol">
+        <h4>Concept A: Ear Guard</h4>
+        <figure class="dimg" style="aspect-ratio:1400/430"><img src="lab_pill.jpg" alt="Five steps: the patient swallows a tagged pill, stomach fluid powers the tag, the tag sends a low-power radio signal, the ear dock records the dose, and the record syncs so a missed dose triggers a follow-up" loading="lazy"></figure>
+        <ul class="facts">
+          <li><b>Alarm, not diagnosis.</b> The ear clip flags that a stroke may be starting; it does not try to tell a bleed from a clot, because an ear-worn sensor cannot see enough of the head.</li>
+          <li><b>Named the key enabler</b> “personal-baseline differential microwave change detection” and carried the change through every page that used it.</li>
+          <li><b>Added ear PPG</b> to flag possible atrial fibrillation and read blood oxygen.</li>
+          <li><b>Worn like a smartwatch</b>: it charges on the pill dock while he washes. Supporting parts: a solid-state micro-battery, the pill tag, ear PPG and a motion sensor.</li>
+        </ul>
+        <p class="dnote">The dock logs every tagged pill. Three days with no dose and the village clinic visits: by then about a third of platelets are no longer protected.</p>
+      </section>
+      <section class="dcol">
+        <h4>Why A+C</h4>
+        <figure class="dimg"><img src="lab_radar.jpg" alt="Four radar charts rating concepts A, B, C and the A+C hybrid against the same needs, with A+C marked as selected" loading="lazy"></figure>
+        <div class="cmp-wrap"><table class="cmp">
+          <thead><tr><th scope="col">Concept</th><th scope="col">Weighted score</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">A+C · Hybrid</th><td class="hi">34.7</td></tr>
+            <tr><th scope="row">C · On-site blood test</th><td>30.7</td></tr>
+            <tr><th scope="row">A · Ear Guard</th><td>18.4</td></tr>
+            <tr><th scope="row">B · Dose patch</th><td>4.2</td></tr>
+          </tbody></table></div>
+        <ul class="facts">
+          <li><b>Weights</b>: move any one weight by ±20% and A+C stays first, by at least 1.6 points.</li>
+          <li><b>Futures</b>: across four scenarios, only A+C always beats today’s care.</li>
+          <li><b>Dropping B</b>: the antiplatelet dose is about 525 mg a week; a reservoir microneedle patch holds about 30 mg.</li>
+        </ul>
+        <p class="dnote">What would flip it: if knowing the pill was taken had no value, A+C would fall to 22.5, below C.</p>
+      </section>
+      <section class="dcol">
+        <h4>The 2046 service</h4>
+        <figure class="dimg" style="aspect-ratio:1400/492"><img src="lab_pathway.jpg" alt="2046 care pathway: the ear clip and pill dock at home feed alarms and blood tests through the village clinic to the county hospital, where a named clinician signs each new plan" loading="lazy"></figure>
+        <p class="dnote">Each key enabler has a fallback. If the P2Y12 test chip stalls, tests stay at the county lab; if the microwave alarm stalls, the dock still tracks doses.</p>
+        <h5>Limits and next steps</h5>
+        <p class="dnote">This is scenario and concept design: nothing was prototyped. We had no local stroke data and did not interview patients. The microwave alarm is the riskiest assumption, since no ear-worn stroke detector is approved today. Next term we build a digital demonstrator, one village over one simulated year, to test whether on-site results can be trusted enough to sign and whether the 3-day rule catches a stopped drug.</p>
+        <p class="dnote">Map: relief from a digital elevation model; roads and river © OpenStreetMap contributors.</p>
+      </section>
+    </div>
+  </div>
+</dialog>
 <dialog class="case" id="shell" aria-label="Shell Eco-marathon engine">
   <div class="case-in">
     <button class="close" type="button" data-close aria-label="Close case study">Close</button>
@@ -1427,7 +1499,7 @@ html.modal-open{overflow:hidden}
     d.addEventListener('close',()=>document.documentElement.classList.remove('modal-open'));
   });
   /* deep links: /#segway, /#hachi-pot, /#project-330 ... open that case study */
-  const SLUG={'project-330':'p330','chery':'p330','electric-gt':'gt','segway':'seg','hachi-pot':'hachi','stackin-beats':'beats','running-blade':'blade','shell-eco-marathon':'shell','aircraft-seat':'seat','good-tenant':'tenant'};
+  const SLUG={'project-330':'p330','chery':'p330','electric-gt':'gt','segway':'seg','hachi-pot':'hachi','stackin-beats':'beats','running-blade':'blade','shell-eco-marathon':'shell','aircraft-seat':'seat','good-tenant':'tenant','lab-within-reach':'lab'};
   function openFromHash(){const h=decodeURIComponent(location.hash.slice(1)).toLowerCase();const id=SLUG[h]||h;const d=id&&document.getElementById(id);
     if(!d||!d.matches('dialog.case'))return;document.querySelectorAll('dialog[open]').forEach(x=>x.close());
     const c=document.getElementById('open-'+id);if(c)c.scrollIntoView({block:'center'});
